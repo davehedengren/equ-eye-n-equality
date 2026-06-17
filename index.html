@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Equ-Eye-ne Equality — Glasses for Horses</title>
+  <meta name="description" content="A charity restoring the sacred 1:1 eye-to-leg ratio in horses. Humans have it. Pirates have it. Spiders have it. Horses deserve it too — one pair of glasses at a time." />
+
+  <!-- Open Graph / social -->
+  <meta property="og:title" content="Equ-Eye-ne Equality — Glasses for Horses" />
+  <meta property="og:description" content="Two eyes. Four legs. A devastating 0.5 ratio. Help us restore equine optical justice." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/hero-horse.png" />
+
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+
+  <!-- Fonts: Fraunces (display, optical), Hanken Grotesk (body), Caveat (the hand-drawn data chart) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..600&family=Hanken+Grotesk:wght@300..800&family=Caveat:wght@400..700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="top">
+    <a class="brand" href="#top" aria-label="Equ-Eye-ne Equality home">
+      <img class="brand__mark" src="assets/logo-emblem.png" alt="" />
+      <span class="brand__name">Equ&#8209;Eye&#8209;ne<span class="brand__sub">Equality</span></span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#crisis">The Crisis</a>
+      <a href="#science">The Science</a>
+      <a href="#impact">Impact</a>
+      <a href="#voices">Voices</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <button class="btn btn--primary nav__cta" data-donate>Donate</button>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero__copy">
+      <p class="eyebrow reveal">A registered<a href="#disclaimer" class="asterisk" title="Please read the fine print">*</a> charity for equine optical justice</p>
+      <h1 class="hero__title reveal" data-delay="1">
+        Every horse deserves a
+        <span class="ratio-emph">1<span class="ratio-colon">:</span>1</span>
+        eye&#8209;to&#8209;leg ratio.
+      </h1>
+      <p class="hero__lede reveal" data-delay="2">
+        Humans have it. Pirates have it. Even <em>spiders</em> have it.
+        Horses? Two eyes. Four legs. A devastating <strong>0.5</strong> ratio.
+        With a single pair of glasses, the balance is restored.
+      </p>
+      <div class="hero__actions reveal" data-delay="3">
+        <button class="btn btn--primary btn--lg" data-donate>Sponsor a pair</button>
+        <a class="btn btn--ghost btn--lg" href="#crisis">See the data</a>
+      </div>
+      <ul class="hero__trust reveal" data-delay="4">
+        <li><b>2</b> lenses = <b>2</b> new eyes</li>
+        <li><b>100%</b> ratio restoration</li>
+        <li><b>0</b> horses turned away</li>
+      </ul>
+    </div>
+    <div class="hero__media reveal" data-delay="2">
+      <div class="hero__frame">
+        <img src="assets/hero-horse.png" alt="A chestnut horse wearing tortoiseshell glasses, gazing thoughtfully across a meadow" />
+      </div>
+      <figcaption class="hero__cap">Bartholomew, 7 — newly corrected to a perfect 4:4.</figcaption>
+    </div>
+  </section>
+
+  <!-- ===================== MARQUEE ===================== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Pirates 1:1</span><span class="dot">✦</span>
+      <span>Humans 2:2</span><span class="dot">✦</span>
+      <span>Spiders 8:8</span><span class="dot">✦</span>
+      <span>Horses 4:2 — unacceptable</span><span class="dot">✦</span>
+      <span>Horses + glasses 4:4 — equality</span><span class="dot">✦</span>
+      <span>Pirates 1:1</span><span class="dot">✦</span>
+      <span>Humans 2:2</span><span class="dot">✦</span>
+      <span>Spiders 8:8</span><span class="dot">✦</span>
+      <span>Horses 4:2 — unacceptable</span><span class="dot">✦</span>
+      <span>Horses + glasses 4:4 — equality</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ===================== THE CRISIS / DATA ===================== -->
+  <section class="crisis section" id="crisis">
+    <div class="section__head reveal">
+      <p class="kicker">The Crisis, charted</p>
+      <h2>The data is, frankly, undeniable.</h2>
+      <p class="section__sub">
+        Across the animal kingdom, eyes and legs arrive in perfect balance.
+        Every creature sits proudly on the Line of Equality — except one.
+      </p>
+    </div>
+
+    <div class="crisis__grid">
+      <!-- Hand-drawn scatter plot, recreated as crisp SVG -->
+      <figure class="chart reveal" data-delay="1">
+        <svg viewBox="0 0 820 660" role="img" aria-labelledby="charttitle chartdesc" class="chart__svg">
+          <title id="charttitle">Eyes versus legs across species</title>
+          <desc id="chartdesc">A scatter plot. Pirates at one-one, humans at two-two, spiders at eight-eight all sit on the line of equality. Horses sit below at four legs, two eyes. With glasses, horses rise to four-four.</desc>
+
+          <!-- line of equality (y = x) -->
+          <line class="chart__equality" x1="90" y1="575" x2="760" y2="115" />
+          <text class="chart__equality-label" x="600" y="150" transform="rotate(-31 600 150)">line of equality</text>
+
+          <!-- axes -->
+          <line class="chart__axis" x1="90" y1="575" x2="790" y2="575" />
+          <line class="chart__axis" x1="90" y1="575" x2="90" y2="55" />
+          <polygon class="chart__axis-head" points="790,575 778,569 778,581" />
+          <polygon class="chart__axis-head" points="90,55 84,67 96,67" />
+
+          <!-- x ticks: 1,2,4,6,8 -->
+          <g class="chart__ticks">
+            <line x1="164" y1="575" x2="164" y2="585"/><text x="164" y="606">1</text>
+            <line x1="239" y1="575" x2="239" y2="585"/><text x="239" y="606">2</text>
+            <line x1="388" y1="575" x2="388" y2="585"/><text x="388" y="606">4</text>
+            <line x1="537" y1="575" x2="537" y2="585"/><text x="537" y="606">6</text>
+            <line x1="686" y1="575" x2="686" y2="585"/><text x="686" y="606">8</text>
+          </g>
+          <!-- y ticks: 1,2,4,6,8 -->
+          <g class="chart__ticks chart__ticks--y">
+            <line x1="90" y1="519" x2="80" y2="519"/><text x="68" y="526">1</text>
+            <line x1="90" y1="464" x2="80" y2="464"/><text x="68" y="471">2</text>
+            <line x1="90" y1="353" x2="80" y2="353"/><text x="68" y="360">4</text>
+            <line x1="90" y1="242" x2="80" y2="242"/><text x="68" y="249">6</text>
+            <line x1="90" y1="131" x2="80" y2="131"/><text x="68" y="138">8</text>
+          </g>
+
+          <!-- axis labels -->
+          <text class="chart__axislabel" x="440" y="645">number of legs</text>
+          <text class="chart__axislabel" x="34" y="300" transform="rotate(-90 34 300)">number of eyes</text>
+
+          <!-- data points -->
+          <g class="pt">
+            <circle cx="164" cy="519" r="7"/>
+            <text x="180" y="514">pirates</text>
+            <text class="pt__coord" x="180" y="538">(1, 1)</text>
+          </g>
+          <g class="pt">
+            <circle cx="239" cy="464" r="7"/>
+            <text x="255" y="459">humans</text>
+            <text class="pt__coord" x="255" y="483">(2, 2)</text>
+          </g>
+          <g class="pt">
+            <circle cx="686" cy="131" r="7"/>
+            <text x="702" y="126">spiders</text>
+            <text class="pt__coord" x="702" y="150">(8, 8)</text>
+          </g>
+
+          <!-- horses (the problem) -->
+          <g class="pt pt--problem">
+            <circle cx="388" cy="464" r="7"/>
+            <text x="404" y="459">horses</text>
+            <text class="pt__coord" x="404" y="483">(4, 2)</text>
+          </g>
+
+          <!-- horses with glasses (the goal) — revealed on toggle -->
+          <g class="pt pt--goal" id="goalPoint">
+            <circle cx="388" cy="353" r="7"/>
+            <text x="404" y="348">horses with glasses</text>
+            <text class="pt__coord" x="404" y="372">(4, 4)</text>
+          </g>
+
+          <!-- the Equ-Eye-ne Equality arrow -->
+          <g class="chart__lift" id="liftArrow">
+            <line x1="388" y1="455" x2="388" y2="372" />
+            <polygon points="388,355 379,375 397,375" />
+            <text class="chart__lift-label" x="300" y="405">Equ-Eye-ne</text>
+            <text class="chart__lift-label" x="305" y="430">Equality</text>
+          </g>
+
+          <!-- the travelling dot that animates up on click -->
+          <circle class="chart__traveldot" id="travelDot" cx="388" cy="464" r="10" />
+        </svg>
+
+        <figcaption class="chart__caption">
+          Fig. 1 — Eye-to-leg parity by species. Horses fall tragically short of the line.
+        </figcaption>
+      </figure>
+
+      <!-- interactive readout -->
+      <aside class="ratiobox reveal" data-delay="2">
+        <p class="ratiobox__kick">Live ratio monitor</p>
+        <div class="ratiobox__readout">
+          <span class="ratiobox__num" id="ratioValue">0.50</span>
+          <span class="ratiobox__label" id="ratioLabel">eyes per leg · critical deficit</span>
+        </div>
+        <div class="ratiobox__bar"><span id="ratioFill"></span></div>
+        <button class="btn btn--primary ratiobox__btn" id="fixBtn">
+          <span class="glasses-ico" aria-hidden="true">👓</span> Give this horse glasses
+        </button>
+        <p class="ratiobox__note" id="ratioNote">
+          One tap fits a corrective pair. Watch the deficit vanish.
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ===================== THE SCIENCE ===================== -->
+  <section class="science section" id="science">
+    <div class="section__head reveal">
+      <p class="kicker">The Science</p>
+      <h2>How two lenses become two eyes.</h2>
+      <p class="section__sub">
+        Our methodology is peer-reviewed by absolutely no one, and yet the
+        arithmetic is airtight.
+      </p>
+    </div>
+
+    <div class="science__steps">
+      <div class="step reveal">
+        <span class="step__n">1</span>
+        <h3>Diagnose the deficit</h3>
+        <p>A horse presents with 2 eyes and 4 legs. Ratio: <b>0.5</b>. Half a horse, optically speaking, is missing.</p>
+      </div>
+      <div class="step reveal" data-delay="1">
+        <span class="step__n">2</span>
+        <h3>Fit the corrective pair</h3>
+        <p>Each lens is, by our generous definition, one (1) supplementary eye. A standard pair contributes exactly <b>+2</b>.</p>
+      </div>
+      <div class="step reveal" data-delay="2">
+        <span class="step__n">3</span>
+        <h3>Restore the balance</h3>
+        <p>2 eyes + 2 lenses = <b>4 eyes</b>. 4 eyes ÷ 4 legs = <b>1.0</b>. Equality, achieved and notarized*.</p>
+      </div>
+    </div>
+
+    <div class="beforeafter reveal" data-delay="1">
+      <figure class="ba ba--before">
+        <img src="assets/before.png" alt="A bay horse squinting, struggling to focus, no glasses" />
+        <figcaption><span class="ba__tag ba__tag--before">Before</span> Ratio 0.5 — squinting at an uncertain future.</figcaption>
+      </figure>
+      <div class="ba__arrow" aria-hidden="true">→</div>
+      <figure class="ba ba--after">
+        <img src="assets/after.png" alt="The same horse wearing glasses, looking confident and bright-eyed" />
+        <figcaption><span class="ba__tag ba__tag--after">After</span> Ratio 1.0 — seeing clearly, standing proud.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===================== IMPACT ===================== -->
+  <section class="impact section" id="impact">
+    <div class="section__head reveal">
+      <p class="kicker">Our Impact</p>
+      <h2>Real numbers. Imaginary methodology.</h2>
+    </div>
+    <div class="impact__grid">
+      <div class="stat reveal">
+        <span class="stat__num" data-count="1247">0</span>
+        <span class="stat__label">horses corrected</span>
+      </div>
+      <div class="stat reveal" data-delay="1">
+        <span class="stat__num" data-count="2494">0</span>
+        <span class="stat__label">lenses fitted</span>
+      </div>
+      <div class="stat reveal" data-delay="2">
+        <span class="stat__num" data-count="100" data-suffix="%">0</span>
+        <span class="stat__label">ratio restoration rate</span>
+      </div>
+      <div class="stat reveal" data-delay="3">
+        <span class="stat__num" data-count="0">0</span>
+        <span class="stat__label">horses left behind</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DONATE / TIERS ===================== -->
+  <section class="give section" id="give">
+    <div class="section__head reveal">
+      <p class="kicker">Make a difference</p>
+      <h2>Sponsor a ratio correction.</h2>
+      <p class="section__sub">Every contribution moves a horse one step closer to the Line of Equality.</p>
+    </div>
+    <div class="tiers">
+      <div class="tier reveal">
+        <p class="tier__price">$12</p>
+        <h3 class="tier__name">A Single Lens</h3>
+        <p class="tier__desc">Funds one lens — one new eye. (We never leave a horse half-corrected, but symbolically: profound.)</p>
+        <button class="btn btn--ghost" data-donate="A Single Lens">Give $12</button>
+      </div>
+      <div class="tier tier--featured reveal" data-delay="1">
+        <p class="tier__flag">Most popular</p>
+        <p class="tier__price">$25</p>
+        <h3 class="tier__name">A Full Pair</h3>
+        <p class="tier__desc">Outfits one horse with a complete corrective pair. Ratio restored to a flawless 1.0.</p>
+        <button class="btn btn--primary" data-donate="A Full Pair">Give $25</button>
+      </div>
+      <div class="tier reveal" data-delay="2">
+        <p class="tier__price">$60</p>
+        <h3 class="tier__name">Designer Frames</h3>
+        <p class="tier__desc">Premium tortoiseshell for the discerning stallion. Vision and dignity, beautifully framed.</p>
+        <button class="btn btn--ghost" data-donate="Designer Frames">Give $60</button>
+      </div>
+      <div class="tier reveal" data-delay="3">
+        <p class="tier__price">$150</p>
+        <h3 class="tier__name">Lifetime Eyecare</h3>
+        <p class="tier__desc">Annual check-ups, frame upgrades, and a complimentary feedbag for life. The whole barn thanks you.</p>
+        <button class="btn btn--ghost" data-donate="Lifetime Eyecare">Give $150</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="voices section" id="voices">
+    <div class="section__head reveal">
+      <p class="kicker">Voices from the pasture</p>
+      <h2>Lives changed, lenses fitted.</h2>
+    </div>
+    <div class="voices__grid">
+      <figure class="quote reveal">
+        <img class="quote__face" src="assets/testimonial-1.png" alt="A grey horse in round gold wire glasses" />
+        <blockquote>"For years I read the eye chart from memory. Now I read it with my eyes — all four of them."</blockquote>
+        <figcaption><b>Professor Wilhelmina</b> · Grey mare, retired</figcaption>
+      </figure>
+      <figure class="quote reveal" data-delay="1">
+        <img class="quote__face" src="assets/testimonial-2.png" alt="A palomino pony in bold colourful glasses" />
+        <blockquote>"My ratio was 0.5 and so was my self-esteem. Today I'm a confident, balanced 1.0. Look at me."</blockquote>
+        <figcaption><b>Sprinkles</b> · Palomino pony, age 3</figcaption>
+      </figure>
+      <figure class="quote reveal" data-delay="2">
+        <img class="quote__face" src="assets/testimonial-3.png" alt="A black Clydesdale in gold aviator sunglasses" />
+        <blockquote>"They said draft horses don't need glasses. They were wrong. I've never felt so seen — or so seeing."</blockquote>
+        <figcaption><b>Sir Reginald</b> · Clydesdale, professional</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===================== FINAL CTA ===================== -->
+  <section class="cta-band">
+    <div class="cta-band__inner reveal">
+      <h2>Help a horse see the world in 1<span class="ratio-colon">:</span>1.</h2>
+      <p>Two eyes shouldn't have to carry four legs alone.</p>
+      <button class="btn btn--primary btn--lg" data-donate>Donate now</button>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section class="faq section" id="faq">
+    <div class="section__head reveal">
+      <p class="kicker">Questions, fairly asked</p>
+      <h2>Frequently squinted questions.</h2>
+    </div>
+    <div class="faq__list reveal" data-delay="1">
+      <details>
+        <summary>Do horses actually need glasses?</summary>
+        <p>Need is such a strong word. Horses have managed for millennia. But "managing" is not the same as enjoying a mathematically balanced eye-to-leg ratio, and we believe horses deserve the latter.</p>
+      </details>
+      <details>
+        <summary>How can a lens count as an eye?</summary>
+        <p>The same way a peg leg counts as a leg and an eyepatch... complicates things for pirates. We use a generous, inclusive, and entirely self-certified definition of "eye."</p>
+      </details>
+      <details>
+        <summary>What about the eyes already on the sides of their heads?</summary>
+        <p>An excellent and anatomically literate point. Those are accounted for in the baseline count of 2. The glasses provide the crucial +2 that lifts the ratio from 0.5 to 1.0.</p>
+      </details>
+      <details>
+        <summary>Is my donation tax-deductible?</summary>
+        <p>No. It is also not a donation. See below. Please consider hugging a real horse instead — emotionally deductible, we'd argue.</p>
+      </details>
+      <details id="disclaimer">
+        <summary>Wait — is any of this real?</summary>
+        <p><strong>No.</strong> Equ-Eye-ne Equality is a comedy bit and a satirical art project born from a stand-up routine. It is <em>not</em> a real charity, no donations are collected, no money is processed, and no horses are (to our knowledge) wearing prescription eyewear because of us. The "Donate" buttons open a friendly little joke. Please don't send money — but do tell your friends about the sacred 1:1 ratio.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <img class="footer__mark" src="assets/logo-emblem.png" alt="" />
+        <div>
+          <p class="footer__name">Equ-Eye-ne Equality</p>
+          <p class="footer__tag">Restoring the sacred 1:1 ratio, one horse at a time.</p>
+        </div>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="#crisis">The Crisis</a>
+        <a href="#science">The Science</a>
+        <a href="#impact">Impact</a>
+        <a href="#give">Donate</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+    <p class="footer__disclaimer">
+      <b>This is a parody.</b> Equ-Eye-ne Equality is a satirical project, not a
+      real charity. No donations are collected and no funds are processed.
+      Please do not send money to put glasses on horses.
+    </p>
+    <p class="footer__meta">
+      Fictional EIN 00-4EYE4LEG · Made with love and questionable math ·
+      Imagery generated with Gemini Nano Banana Pro
+    </p>
+  </footer>
+
+  <!-- ===================== DONATE MODAL ===================== -->
+  <div class="modal" id="donateModal" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__x" data-close aria-label="Close">×</button>
+      <div class="modal__emoji" aria-hidden="true">🐴👓</div>
+      <h3 id="modalTitle">You almost gave to <span id="modalTier">the horses</span>!</h3>
+      <p>
+        Here's the thing: <strong>this is a joke.</strong> Equ-Eye-ne Equality
+        isn't a real charity, so there's nothing to process and nothing to pay.
+      </p>
+      <p class="modal__sub">
+        But your instinct to help a horse achieve a balanced eye-to-leg ratio?
+        Genuinely beautiful. Go pet a horse. Tell someone the spiders are at 8:8.
+      </p>
+      <button class="btn btn--primary" data-close>I'll cherish the ratio instead</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
